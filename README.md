@@ -583,6 +583,7 @@ We envision a future where:
 | --------- | ----------- | ----------- | ---------- | ------------ | ---------- | ------------- | --------- |
 | Awesome MCP ZH | [yzfly/Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) ![](https://img.shields.io/github/stars/yzfly/Awesome-MCP-ZH.svg) | Chinese resources for MCP |  | 📚Resources | ⭐⭐Intermediate | 🟢Active | ★★★★★ |
 | Awesome MCP Servers | [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) ![](https://img.shields.io/github/stars/appcypher/awesome-mcp-servers.svg) | MCP server implementations for AI model interaction |  | 💻Code+🛠️Tools | ⭐⭐Intermediate | 🟢Active | ★★★★★ |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) | Mac과 AI 에이전트를 위한 로컬 포토그래픽 메모리. | [remyndai.com](https://remyndai.com) | Productivity | - | - | - |
 
 ---
 
