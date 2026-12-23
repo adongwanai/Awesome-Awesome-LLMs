@@ -294,6 +294,7 @@ We envision a future where:
 | Chinese LLM | [zhenlohuang/awesome-chinese-llm](https://github.com/zhenlohuang/awesome-chinese-llm) ![](https://img.shields.io/github/stars/zhenlohuang/awesome-chinese-llm.svg) | Comprehensive list of Chinese language models and resources |  | 💻Code+Models | ⭐⭐Intermediate | 🟢Active | ★★★★☆ |
 | AI in Finance | [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) ![](https://img.shields.io/github/stars/georgezouq/awesome-ai-in-finance.svg) | Collection of AI applications in finance |  | 📄Papers+💻Code | ⭐⭐⭐Advanced | 🟡Stable | ★★★★☆ |
 | Chinese NLP Models | [lonePatient/awesome-pretrained-chinese-nlp-models](https://github.com/lonePatient/awesome-pretrained-chinese-nlp-models) ![](https://img.shields.io/github/stars/lonePatient/awesome-pretrained-chinese-nlp-models.svg) | Pre-trained Chinese NLP models and resources |  | 💻Code+Models | ⭐⭐Intermediate | 🟡Stable | ★★★★☆ |
+| Kimi K3.2 Flash | [Awesome Kimi K3.2 Flash](https://github.com/dore202eth/awesome-kimi-k3.2-flash) ![](https://img.shields.io/github/stars/dore202eth/awesome-kimi-k3.2-flash.svg) | Showcase, reviews, tips, pricing and open-weights tracker for Moonshot AI's Kimi K3.2 Flash. | | 🔀Mixed | ⭐⭐Intermediate | 🟢Active | ★★★★☆ |
 
 ---
 
